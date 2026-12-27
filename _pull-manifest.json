@@ -1,0 +1,141 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/CHANGELOG.md",
+      "listed_size": 297,
+      "written_size": 297
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/INSTALL.md",
+      "listed_size": 341,
+      "written_size": 341
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/LICENSE.md",
+      "listed_size": 298,
+      "written_size": 298
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/PRODUCT-ID",
+      "listed_size": 15,
+      "written_size": 15
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/QUICKSTART.md",
+      "listed_size": 235,
+      "written_size": 235
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/README.md",
+      "listed_size": 257,
+      "written_size": 257
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/SECURITY.md",
+      "listed_size": 289,
+      "written_size": 289
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/START-HERE.md",
+      "listed_size": 332,
+      "written_size": 332
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/SUPPORT.md",
+      "listed_size": 260,
+      "written_size": 260
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/install.sh",
+      "listed_size": 677,
+      "written_size": 677
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/migrations/001_initial.sql",
+      "listed_size": 1243,
+      "written_size": 1243
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/requirements.txt",
+      "listed_size": 227,
+      "written_size": 227
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/src/app.py",
+      "listed_size": 8497,
+      "written_size": 8497
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/src/templates/base.html",
+      "listed_size": 3705,
+      "written_size": 3705
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/src/templates/categories.html",
+      "listed_size": 576,
+      "written_size": 576
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/src/templates/dashboard.html",
+      "listed_size": 1068,
+      "written_size": 1068
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/src/templates/login.html",
+      "listed_size": 630,
+      "written_size": 630
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/src/templates/payments.html",
+      "listed_size": 914,
+      "written_size": 914
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/src/templates/setup.html",
+      "listed_size": 860,
+      "written_size": 860
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/src/templates/subscriptions.html",
+      "listed_size": 1385,
+      "written_size": 1385
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/start.sh",
+      "listed_size": 649,
+      "written_size": 649
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/status.sh",
+      "listed_size": 481,
+      "written_size": 481
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/stop.sh",
+      "listed_size": 466,
+      "written_size": 466
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/tests/conftest.py",
+      "listed_size": 589,
+      "written_size": 589
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/tests/test_ms05_app.py",
+      "listed_size": 4289,
+      "written_size": 4289
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS05-SUBSCRIPTION-TRACKING/uninstall.sh",
+      "listed_size": 368,
+      "written_size": 368
+    }
+  ],
+  "skipped": []
+}

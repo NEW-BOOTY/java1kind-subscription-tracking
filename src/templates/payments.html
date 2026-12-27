@@ -1,0 +1,14 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Payments</h1>
+<div class="card"><form method="POST" class="form-row">
+  <div class="field"><label>Subscription</label><select name="subscription_id"><option value="">Select...</option>{% for s in subscriptions %}<option value="{{ s.id }}">{{ s.name }}</option>{% endfor %}</select></div>
+  <div class="field"><label>Amount</label><input name="amount" type="number" step="0.01" required></div>
+  <div class="field" style="align-self:flex-end"><button class="btn" type="submit">Record</button></div>
+</form></div>
+<div class="card"><table><tr><th>Sub ID</th><th>Amount</th><th>Date</th></tr>
+{% for p in payments %}<tr><td>{{ p.subscription_id }}</td><td>${{ p.amount }}</td><td>{{ p.paid_date }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

@@ -1,0 +1,17 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Dashboard</h1>
+<div class="stat-grid">
+  <div class="stat"><div class="num">{{ stats.total }}</div><div class="label">Total Subs</div></div>
+  <div class="stat"><div class="num">{{ stats.active }}</div><div class="label">Active</div></div>
+  <div class="stat"><div class="num">${{ "%.2f"|format(stats.monthly) }}</div><div class="label">Monthly Cost</div></div>
+  <div class="stat"><div class="num">${{ "%.2f"|format(stats.annual) }}</div><div class="label">Annual Cost</div></div>
+  <div class="stat"><div class="num">{{ stats.payments }}</div><div class="label">Payments</div></div>
+</div>
+<div class="card"><h2 style="font-size:1rem;margin-bottom:.75rem;">Upcoming Renewals</h2>
+<table><tr><th>Name</th><th>Amount</th><th>Renewal</th></tr>
+{% for s in upcoming %}<tr><td>{{ s.name }}</td><td>${{ s.amount }}</td><td>{{ s.renewal_date or '—' }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
